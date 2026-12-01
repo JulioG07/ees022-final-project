@@ -1,0 +1,74 @@
+/* ==========================================================
+   nav.css — the ONLY shared file. Every page links it so the
+   top bar looks identical across all 4 tabs.
+   Change this only after talking to the whole team.
+   ========================================================== */
+
+/* The bar itself: sticks to the top while you scroll */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #0d1b2a;            /* dark navy, neutral for every tab */
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Inner row: site name on the left, links on the right */
+.site-nav .nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 56px;
+}
+
+/* Site name / home link */
+.site-nav .nav-brand {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 15px;
+}
+
+/* The list of tab links. On small phones it scrolls sideways
+   instead of breaking onto two lines. */
+.site-nav .nav-links {
+  display: flex;
+  gap: 4px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.site-nav .nav-links::-webkit-scrollbar { display: none; }
+
+/* Each individual link */
+.site-nav .nav-links a {
+  display: block;
+  padding: 8px 12px;
+  color: #c9d3de;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.site-nav .nav-links a:hover { color: #fff; }
+
+/* The tab you're currently on gets highlighted.
+   Each page marks its own link with aria-current="page". */
+.site-nav .nav-links a[aria-current="page"] {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+/* On phones, hide the long site name so the links have room */
+@media (max-width: 560px) {
+  .site-nav .nav-brand { display: none; }
+  .site-nav .nav-links { margin-left: 0; }
+}

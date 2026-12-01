@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ocean Is Turning Sour | EES 022</title>
+  <meta name="description" content="Ocean acidification is weakening shells. Solar power at Lehigh shows how cutting CO2 can help.">
+
+  <!-- Fonts: Source Serif 4 for reading, Inter for headings, captions, and labels -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Shared top bar (same on every tab) -->
+  <link rel="stylesheet" href="css/nav.css">
+  <!-- Julio's own styles for this tab -->
+  <link rel="stylesheet" href="css/ocean.css">
+</head>
+<body>
+
+  <!-- ================= SHARED NAV (copy exactly onto every page) ================= -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">EES 022 · Problems &amp; Solutions</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ocean.html" aria-current="page">Ocean Acidification</a></li>
+        <li><a href="kang.html">Heatwaves</a></li>
+        <li><a href="jackson.html">Forest Fires</a></li>
+        <li><a href="spencer.html">Trees</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <article class="article">
+
+    <!-- ================= TITLE BLOCK ================= -->
+    <header class="article-head">
+      <h1>The Ocean Is Turning Sour. The Sun Can Help.</h1>
+      <p class="dek">
+        The ocean has quietly absorbed a third of our carbon pollution, and the shells of sea life are
+        paying for it. Lehigh's own solar panels show one way to slow it down.
+      </p>
+      <p class="byline">By <strong>Julio Goitia</strong> <span class="sep">|</span> EES 022 Final Project <span class="sep">|</span> Fall 2026</p>
+    </header>
+
+    <!-- Image 1: lead photo, wider than the text column -->
+    <figure class="figure wide" data-label="images/hero-ocean.jpg">
+      <img src="images/hero-ocean.jpg" alt="Sunlight filtering through clear ocean water" onerror="this.remove()">
+      <figcaption>The ocean absorbs about 30 percent of the carbon dioxide people release. <span class="credit">Photo: Unsplash</span></figcaption>
+    </figure>
+
+    <!-- ================= THE PROBLEM ================= -->
+    <div class="body">
+      <p class="lede">
+        Every time we burn coal, oil, or natural gas for electricity, heat, or driving, carbon dioxide
+        goes into the air. Before the Industrial Revolution, the air held about 280 parts per million
+        (ppm) of CO₂. In May 2025, the monthly average measured at NOAA's Mauna Loa Observatory in Hawaii
+        passed 430 ppm for the first time, more than 50 percent higher than before we started burning
+        fossil fuels.
+      </p>
+      <p>
+        That extra CO₂ does not all stay in the air. The ocean absorbs about 30 percent of it. That sounds
+        helpful, but it comes with a cost: when CO₂ mixes with seawater, it forms carbonic acid, the same
+        weak acid that makes soda fizzy and sour.
+      </p>
+      <p>
+        Scientists measure acidity with the pH scale, where lower numbers mean more acidic. Since the
+        Industrial Revolution, the pH of the ocean's surface has dropped by 0.1. Because the scale works in
+        multiples of ten, that small drop means the ocean is about 30 percent more acidic than it used to
+        be. This is called <em>ocean acidification</em>.
+      </p>
+
+      <!-- Visual 6: pH scale drawn in code -->
+      <figure class="figure">
+        <div class="ph-scale" role="img" aria-label="pH scale from 0 to 14. Our lab water was 5.3, pure water is 7, and today's ocean is about 8.1.">
+          <div class="ph-bar"></div>
+          <!-- Each marker's position = pH / 14 -->
+          <div class="ph-mark below lab" style="--ph: 5.3"><span>Our lab water<br><b>5.3</b></span></div>
+          <div class="ph-mark below pure" style="--ph: 7"><span>Pure water<br><b>7</b></span></div>
+          <div class="ph-mark above" style="--ph: 8.1"><span>Ocean today<br><b>8.1</b></span></div>
+          <div class="ph-ends"><span>0 (more acidic)</span><span>14 (more basic)</span></div>
+        </div>
+        <figcaption>The pH scale. Before the Industrial Revolution the ocean's surface sat near 8.2; today it is about 8.1, and it keeps sliding toward the acidic end.</figcaption>
+      </figure>
+
+      <h2>Shells are made of what acid dissolves</h2>
+      <p>
+        Oysters, clams, mussels, corals, and tiny sea snails called pteropods build their shells and
+        skeletons from calcium carbonate. More acidic water makes those shells harder to build and can even
+        dissolve them. Pteropods are food for animals from krill to juvenile salmon to whales, so damage at
+        the bottom of the food chain spreads upward.
+      </p>
+    </div>
+
+    <!-- Image 2 -->
+    <figure class="figure" data-label="images/pteropod.jpg">
+      <img src="images/pteropod.jpg" alt="Four views of a pteropod shell slowly dissolving in acidic seawater" onerror="this.remove()">
+      <figcaption>A pteropod shell dissolving over 45 days in seawater with the acidity expected by the year 2100. <span class="credit">Image: Smithsonian Ocean Portal</span></figcaption>
+    </figure>
+
+    <div class="body">
+      <p>
+        This is already happening. Between 2006 and 2008, one of the Pacific Northwest's main oyster
+        hatcheries lost 70 to 80 percent of its baby oysters. The owners first blamed bacteria, but
+        researchers traced the die-offs to acidified seawater.
+      </p>
+
+      <!-- Image 4: small photo floated beside the text -->
+      <figure class="figure inset" data-label="images/oysters.jpg">
+        <img src="images/oysters.jpg" alt="Two workers tending rows of oyster racks in shallow water" onerror="this.remove()">
+        <figcaption>Oyster farmers were among the first to feel the effects. <span class="credit">Photo: Unsplash</span></figcaption>
+      </figure>
+
+      <p>
+        More than a billion people around the world depend on food from the ocean as their main source of
+        protein. That makes acidification a food and jobs problem, not only a nature problem.
+      </p>
+
+      <!-- One pull quote, a common magazine touch -->
+      <blockquote class="pull">
+        A 0.1 drop in pH sounds tiny. It means the ocean is about 30 percent more acidic.
+      </blockquote>
+
+      <!-- ================= OUR LAB ================= -->
+      <h2>What we saw in our own lab</h2>
+      <p>
+        In class we tested this ourselves. We weighed a piece of shell, left it in carbonated water for four
+        weeks, then weighed it again. Carbonated water is simply water with CO₂ dissolved in it, the same
+        chemistry happening in the ocean, only stronger.
+      </p>
+
+      <!-- Lab results table -->
+      <figure class="figure">
+        <table class="data-table">
+          <thead>
+            <tr><th>Solution</th><th>pH</th><th>Mass before</th><th>Mass after 4 weeks</th><th>Mass lost</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Carbonated water</td><td>5.3</td><td>1.9 g</td><td>1.8 g</td><td>5.3%</td></tr>
+          </tbody>
+        </table>
+        <figcaption>Results of our EES 022 shell dissolution experiment.</figcaption>
+      </figure>
+
+      <p>
+        The shell lost 0.1 grams, about 5 percent of its mass. Our water, at pH 5.3, was far more acidic than
+        today's ocean at 8.1, so it showed in weeks what the ocean does over decades. Our scale only measured
+        to a tenth of a gram, so the exact amount is uncertain, but the direction is clear: more CO₂ in the
+        water means weaker shells.
+      </p>
+    </div>
+
+    <!-- Image 3: your own lab photo -->
+    <figure class="figure" data-label="images/shell-lab.jpg">
+      <img src="images/shell-lab.jpg" alt="A pile of oyster shells" onerror="this.remove()">
+      <figcaption>Oyster shells are made of calcium carbonate, the same material as the shell we tested. <span class="credit">Photo: Unsplash</span></figcaption>
+    </figure>
+
+    <!-- ================= ROOT CAUSE ================= -->
+    <div class="body">
+      <h2>We are speeding up the carbon cycle</h2>
+      <p>
+        In Lab 2 we mapped the carbon cycle, the way carbon moves between the air, plants, soil, the ocean,
+        and rocks. It runs at two speeds. The fast cycle moves carbon between the air, plants, soil, and
+        ocean over years to about 10,000 years. The slow cycle locks carbon away in rocks such as coal, oil,
+        and limestone for millions of years.
+      </p>
+      <p>
+        Burning fossil fuels takes carbon out of that slow storage and puts it into the fast cycle in just a
+        couple hundred years, faster than nature can pull it back out. The ocean takes in part of that extra
+        carbon, and acidification is the result.
+      </p>
+
+      <!-- Visual 7: carbon cycle diagram drawn as an SVG -->
+      <figure class="figure">
+        <svg class="cycle-svg" viewBox="0 0 640 290" role="img" aria-label="Diagram: carbon stored in coal, oil, and gas for millions of years is burned into the air in about 200 years. About 30 percent of it is absorbed by the ocean, causing acidification.">
+          <!-- Arrowhead shapes (one red, one blue) -->
+          <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" class="svg-arrowhead" />
+            </marker>
+            <marker id="arrowhead-blue" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" class="svg-arrowhead blue" />
+            </marker>
+          </defs>
+
+          <!-- Air (top left) and Ocean (top right) -->
+          <g class="svg-node"><circle cx="120" cy="60" r="40"/><text x="120" y="65">Air</text></g>
+          <g class="svg-node ocean"><circle cx="520" cy="60" r="40"/><text x="520" y="65">Ocean</text></g>
+
+          <!-- Arrow 2: Air → Ocean -->
+          <line x1="166" y1="60" x2="462" y2="60" class="svg-arrow blue" marker-end="url(#arrowhead-blue)" />
+          <text x="317" y="44" class="svg-arrow-label blue" text-anchor="middle"><tspan class="strong">~30% absorbed</tspan> → acidification</text>
+
+          <!-- Fossil fuel store (bottom left) -->
+          <rect x="20" y="204" width="200" height="54" class="svg-rock" />
+          <text x="120" y="236" class="svg-rock-text" text-anchor="middle">Coal · Oil · Gas</text>
+          <text x="120" y="280" class="svg-sub" text-anchor="middle">Stored for millions of years</text>
+
+          <!-- Arrow 1: Coal/Oil/Gas → Air -->
+          <line x1="120" y1="200" x2="120" y2="118" class="svg-arrow" marker-end="url(#arrowhead)" />
+          <text x="136" y="152" class="svg-arrow-label">burned in <tspan class="strong">~200 years</tspan></text>
+        </svg>
+        <figcaption>Carbon that took millions of years to store underground is burned into the air in about two centuries. The ocean absorbs about 30 percent of it, and that is what makes it more acidic.</figcaption>
+      </figure>
+
+      <p>
+        So the most direct way to slow ocean acidification is to put less CO₂ into the air in the first
+        place. Electricity is one of the biggest places to start, because we can make it without burning
+        anything.
+      </p>
+
+      <!-- ================= THE SOLUTION ================= -->
+      <h2>Making electricity from the sun</h2>
+      <p>
+        Solar panels turn sunlight directly into electricity, with no burning and no CO₂ released while they
+        run. Most panels sold today convert about 20 percent of the sunlight that hits them. Every
+        kilowatt-hour (kWh) a solar panel makes is one a fossil fuel power plant does not have to make. The
+        U.S. Environmental Protection Agency estimates that each clean kWh avoids about 0.000672 metric tons
+        of CO₂. That is small for one kWh, but it adds up fast.
+      </p>
+      <p>
+        We do not have to imagine this. Lehigh built a 3.1-megawatt solar array on the Goodman Campus,
+        finished in 2024, and it is where our class collected solar data. In a typical year it produces about
+        4,610,567 kWh, more than enough to power all of Goodman Campus, though only about 7 percent of the
+        university's total electricity. Using the EPA's numbers, that array keeps about <strong>3,100 metric
+        tons of CO₂</strong> out of the air every year, the same as taking about <strong>720 cars</strong> off
+        the road.
+      </p>
+    </div>
+
+    <!-- Image 5 -->
+    <figure class="figure wide" data-label="images/goodman-solar.jpg">
+      <img src="images/goodman-solar.jpg" alt="Rows of solar panels at Lehigh's Goodman Campus array" onerror="this.remove()">
+      <figcaption>Lehigh's 3.1-megawatt solar array on the Goodman Campus, where our class measured sunlight. <span class="credit">Photo: Lehigh University</span></figcaption>
+    </figure>
+
+    <div class="body">
+      <p>
+        Our class measured sunlight at Goodman in September and October. In September we averaged 325 watts
+        per square meter, close to the expected 347 for our latitude. In October we averaged only 46, far
+        below the expected 260. Shorter days, a lower sun, clouds on our measurement days, and different
+        panel angles all lowered our October readings. Pennsylvania gets enough sun to make real power, but
+        the amount changes a lot from month to month.
+      </p>
+
+      <!-- Visual 8: sunlight chart, bars are drawn by js/ocean.js -->
+      <figure class="figure">
+        <p class="chart-title">Sunlight at Goodman Campus, watts per square meter</p>
+        <div id="sun-chart" class="sun-chart" role="img"
+             aria-label="September: we measured 325 plus or minus 176 watts per square meter, expected 347. October: we measured 46 plus or minus 40, expected 260."></div>
+        <div class="chart-legend">
+          <span><i class="key measured"></i>Our measurement (lines show the spread)</span>
+          <span><i class="key reference"></i>Expected at 40°N</span>
+        </div>
+        <figcaption>Our October readings were about seven times lower than September's.</figcaption>
+      </figure>
+
+      <!-- ================= SCALING UP ================= -->
+      <h2>Scaling it up</h2>
+      <p>
+        The Goodman array covers only about 7 percent of Lehigh's electricity. In Lab 12, I designed new
+        arrays on open land at the Goodman and Stabler campuses and nearby sites. Running the whole
+        university on solar would take about 727,000 square meters of panels, roughly 136 football fields.
+        That would avoid about 42,800 metric tons of CO₂ a year, the same as taking about 10,000 cars off the
+        road.
+      </p>
+      <p>
+        Open land near campus runs out, so rooftops are the next place to look. The space is already built
+        and unused. Try it below with five campus buildings whose roofs I measured in Google Earth.
+      </p>
+    </div>
+
+    <!-- ================= INTERACTIVE CALCULATOR ================= -->
+    <figure class="figure interactive" id="calc">
+      <p class="interactive-label">Interactive</p>
+      <h3 class="calc-title">What if this roof had solar panels?</h3>
+
+      <div class="calc-inputs">
+        <div class="field">
+          <label for="building">Building</label>
+          <select id="building">
+            <!-- value = roof area in m², measured in Google Earth -->
+            <option value="3322.86">Health, Science &amp; Technology (HST)</option>
+            <option value="2878.51" selected>Fairchild-Martindale Library</option>
+            <option value="2060.33">Rauch Business Center</option>
+            <option value="1847.55">Business Innovation Center</option>
+            <option value="1417.34">Rathbone Hall</option>
+            <option value="11526.59">All five buildings</option>
+            <option value="custom">Custom size</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="area">Roof area: <output id="area-out">2,879</output> m²</label>
+          <input type="range" id="area" min="100" max="12000" step="10" value="2879">
+        </div>
+      </div>
+
+      <!-- Results update live -->
+      <div class="calc-results" aria-live="polite">
+        <div class="result"><span class="result-num" id="r-kwh">–</span><span class="result-label">kWh per year</span></div>
+        <div class="result"><span class="result-num" id="r-co2">–</span><span class="result-label">metric tons of CO₂ avoided per year</span></div>
+        <div class="result"><span class="result-num" id="r-cars">–</span><span class="result-label">cars taken off the road</span></div>
+      </div>
+      <p class="calc-note" id="r-share"></p>
+
+      <figcaption>
+        Assumes panels fit on about 60 percent of a roof (vents, edges, and shade take the rest). Electricity
+        = panel area × 88 kWh per square meter per year, from my Lab 12 design (63,750,000 kWh ÷ 727,000 m²).
+        CO₂ = kWh × 0.000672 metric tons; cars = CO₂ ÷ 4.29 metric tons per car (EPA). Real output depends on
+        each roof's angle, direction, and shade.
+      </figcaption>
+    </figure>
+
+    <div class="body">
+      <p>
+        All five roofs together would avoid about 409 metric tons of CO₂ a year. That is still only about
+        1 percent of Lehigh's electricity, which shows that rooftops are a good start but large arrays are
+        still needed. The same math works for any school, business, or home roof.
+      </p>
+
+      <!-- ================= LIMITS ================= -->
+      <h2>What solar cannot do on its own</h2>
+      <p>
+        <strong>The sun is not always out.</strong> Panels make nothing at night and less in winter, as our
+        October readings showed, so solar needs batteries or other clean sources alongside it.
+      </p>
+      <p>
+        <strong>Panels need mined materials.</strong> Solar cells are made from silicon refined from quartz,
+        plus other minerals, and as we learned in Lab 7, these have to be mined and sourced responsibly.
+      </p>
+      <p>
+        <strong>It slows the problem; it does not undo it.</strong> The CO₂ already in the ocean will take a
+        long time to clear. Cutting emissions now keeps acidification from getting worse while other
+        solutions catch up.
+      </p>
+      <p class="end">
+        The ocean has been cleaning up after us for two centuries. Every rooftop and field of panels we add is
+        one less load of carbon we ask it to carry.
+      </p>
+    </div>
+
+    <!-- ================= SOURCES + AI DISCLOSURE ================= -->
+    <footer class="body notes">
+      <h2>Sources</h2>
+      <h3>Class data and materials</h3>
+      <ul>
+        <li>EES 022 Lab 2: Carbon cycle lecture (short- and long-term carbon cycle, reservoirs and fluxes), Lehigh University, Fall 2026.</li>
+        <li>EES 022 Labs 3, 9, and 12: Goodman Campus sunlight measurements (Sept. and Oct. 2026), data analysis, and Lab 12 Energy Resources. Production data: <a href="https://pubdisplay.alsoenergy.com/kiosk/18014398509547813?dashkey=2a5669734b6557484343413d3d&amp;tag=8677888">Goodman solar array dashboard</a>.</li>
+        <li>EES 022 Oceans lab and lecture: ocean acidification, pH, and shell dissolution experiment.</li>
+        <li>EES 022 Lab 7: Providing minerals for modern society.</li>
+        <li>Roof areas measured by the author in Google Earth.</li>
+      </ul>
+      <h3>Web sources</h3>
+      <ul>
+        <li>NOAA Climate.gov, <a href="https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide">"Climate change: atmospheric carbon dioxide."</a></li>
+        <li>Scripps Institution of Oceanography, <a href="https://scripps.ucsd.edu/news/annual-carbon-dioxide-peak-passes-another-milestone">"Annual Carbon Dioxide Peak Passes Another Milestone"</a> (2025).</li>
+        <li>NOAA, <a href="https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification">"Ocean acidification" education resource collection.</a></li>
+        <li>NOAA PMEL, <a href="https://pmel.noaa.gov/co2/story/What+is+Ocean+Acidification%3F">"What is Ocean Acidification?"</a></li>
+        <li>Yale Environment 360, <a href="https://e360.yale.edu/features/northwest_oyster_die-offs_show_ocean_acidification_has_arrived">"Northwest Oyster Die-offs Show Ocean Acidification Has Arrived."</a></li>
+        <li>OA-ICC, <a href="https://news-oceanacidification-icc.org/2018/08/10/marine-life-and-ocean-acidity/">"Marine life and ocean acidity."</a></li>
+        <li>Smithsonian Ocean Portal, <a href="https://www.ocean.si.edu/ocean-life/invertebrates/ocean-acidification">"Ocean Acidification."</a></li>
+        <li>U.S. EPA, <a href="https://www.epa.gov/energy/greenhouse-gas-equivalencies-calculator-revision-history">"Greenhouse Gas Equivalencies Calculator – Revision History"</a> (Oct. 2024 factors).</li>
+        <li>University of Michigan CSS, <a href="https://css.umich.edu/factsheets/photovoltaic-energy-factsheet">"Solar PV Energy Factsheet."</a></li>
+        <li>Solar Builder, <a href="https://solarbuildermag.com/projects/standard-solar-completes-3-1-mw-solar-array-on-lehigh-university-campus/">"Standard Solar completes 3.1 MW solar array on Lehigh University campus"</a> (2024).</li>
+        <li>Lehigh University Facilities, <a href="https://facilities.lehigh.edu/about-facilities/goodman-campus-solar-array">"Goodman Campus Solar Array."</a></li>
+        <li>Lehigh University News, <a href="https://news.lehigh.edu/edf-renewables-commences-construction-on-the-solar-array-project-at-lehigh-university">"EDF Renewables Commences Construction on the Solar Array Project at Lehigh University."</a></li>
+      </ul>
+
+      <details>
+        <summary>AI disclosure</summary>
+        <p>
+          AI tool used: Claude Opus 5.5 (Anthropic), used to brainstorm the topic, find and summarize web
+          sources, draft and organize the text, and build this web page. All class data, roof measurements,
+          and final interpretations are my own.
+        </p>
+        <p>Prompts submitted (copied as written):</p>
+        <ol>
+          <li>"Myself and my other 3 teammates are gonna build a website, each tab will address a different problem and different solution. I wanna come up with my problem/solution. I can provide you with the data collected in class and answer any clarifying questions you may have, but let's come up with a solution/problem that's convenient for me to work on and maximizes my grade."</li>
+          <li>"Help me find credible sources related to Ocean Acidification. I need sources that explain the problem, its causes, environmental consequences, and potential solutions. Include the original links and summarize the most relevant findings."</li>
+          <li>"I'm going to provide you with the sources we've gathered and the data we collected in class. Help me identify the most relevant findings, explain important scientific concepts, and explore potential connections between the research and our class data."</li>
+          <li>"Based on the environmental problem, research, and class data, help me brainstorm realistic solutions. Consider their feasibility, potential environmental impact, and how effectively they address the underlying causes. Help me identify the strongest supporting evidence for the proposed solution."</li>
+          <li>"Help me organize everything we've discussed into a structured outline to write out this article. I want a logical progression that introduces the problem, explains its causes and consequences, incorporates relevant research and class data, and presents the proposed solution. Make sure the content is clear, engaging, and understandable to someone visiting the website."</li>
+          <li>"Before we build my own tab, let's talk about how my own article will look like, and how the navigation of this website will look like. And what stack do you have in mind."</li>
+        </ol>
+        <p>
+          <strong>Building the website (interactive session):</strong> after prompt 6, Claude and I built this page
+          together over many rounds of back-and-forth. I supplied the class data, the shell experiment results,
+          the roof measurements I took in Google Earth, and the photos, and I directed each revision.
+        </p>
+      </details>
+    </footer>
+  </article>
+
+  <footer class="site-footer">
+    <p>EES 022 Final Project · Lehigh University · Fall 2026</p>
+  </footer>
+
+  <script src="js/ocean.js"></script>
+</body>
+</html>
