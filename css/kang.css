@@ -1,0 +1,174 @@
+/* ==========================================================
+   kang.css — Kang's tab: "Extreme Weather: Heatwaves and Solar Power"
+   Same magazine layout as the other articles, with a warm
+   heat-orange accent instead of ocean blue.
+   ========================================================== */
+
+/* ---------- Colors + sizes (change them here) ---------- */
+:root {
+  --ink: #1b1b1b;          /* main text */
+  --ink-soft: #5c5c5c;     /* captions, labels */
+  --rule: #dcdcdc;         /* thin divider lines */
+  --accent: #b5451b;       /* heat orange-red for highlights */
+  --accent-soft: #e9b49a;  /* lighter orange for less important bars */
+  --column: 680px;         /* reading width */
+  --wide: 1040px;          /* width of big photos */
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.7;
+}
+img { display: block; width: 100%; height: auto; }
+a { color: var(--accent); text-underline-offset: 2px; }
+
+/* ---------- Layout: everything centers in the page ---------- */
+.article { padding: 56px 16px 80px; }
+.article-head,
+.body,
+.figure { max-width: var(--column); margin-left: auto; margin-right: auto; }
+.figure.wide { max-width: var(--wide); }
+
+/* ==========================================================
+   TITLE BLOCK
+   ========================================================== */
+.article-head { margin-bottom: 40px; }
+.article-head h1 {
+  font-family: var(--sans);
+  font-size: clamp(34px, 5.5vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+/* "Dek" = the one-sentence summary under a headline */
+.dek { font-size: 23px; line-height: 1.5; color: #3a3a3a; margin: 0 0 24px; }
+.byline {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--ink-soft);
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  margin: 0;
+}
+.byline strong { color: var(--ink); font-weight: 600; }
+.byline .sep { margin: 0 8px; color: var(--rule); }
+
+/* ==========================================================
+   BODY TEXT
+   ========================================================== */
+.body p { margin: 0 0 1.2em; }
+
+/* Drop cap on the very first paragraph */
+.lede::first-letter {
+  float: left;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 4.1em;
+  line-height: 0.85;
+  margin: 0.06em 0.1em 0 0;
+  color: var(--accent);
+}
+
+.body h2 {
+  font-family: var(--sans);
+  font-size: 27px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin: 2.2em 0 0.7em;
+}
+
+/* Pull quote: big italic line set off by thin rules */
+.pull {
+  margin: 2em 0;
+  padding: 0.6em 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  font-size: 27px;
+  line-height: 1.4;
+  font-style: italic;
+}
+.end { font-style: italic; }
+
+/* ==========================================================
+   FIGURES + CAPTIONS
+   If a photo file is missing, the <img> removes itself and a
+   gray box shows the file name you still need to upload.
+   ========================================================== */
+.figure { margin-top: 44px; margin-bottom: 44px; }
+.body .figure { margin-top: 36px; margin-bottom: 36px; }
+
+.figure:not(:has(img, svg, .hbar-chart)) {
+  aspect-ratio: 16 / 9;
+  background: #f1f1f1;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  font-family: var(--sans);
+  padding: 16px;
+}
+.figure:not(:has(img, svg, .hbar-chart))::before {
+  content: "Upload photo: " attr(data-label);
+  font-size: 14px; color: var(--ink-soft);
+}
+.figure:not(:has(img, svg, .hbar-chart)) figcaption { display: none; }
+
+figcaption {
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-top: 10px;
+}
+.credit { color: #8a8a8a; }
+.credit::before { content: " "; }
+
+/* ==========================================================
+   HEAT CYCLE DIAGRAM (SVG)
+   ========================================================== */
+.cycle-svg { width: 100%; height: auto; font-family: var(--sans); }
+.svg-step rect { fill: #fbeee7; stroke: var(--accent); stroke-width: 1.5; }
+.svg-step text { font-size: 16px; font-weight: 600; text-anchor: middle; fill: var(--ink); }
+.svg-arrow { stroke: var(--accent); stroke-width: 2.5; }
+.svg-arrowhead { fill: var(--accent); }
+
+/* ==========================================================
+   SUNLIGHT BY DIRECTION: horizontal bar chart
+   ========================================================== */
+.chart-title { font-family: var(--sans); font-size: 15px; font-weight: 600; margin: 0 0 16px; }
+.hbar-chart { font-family: var(--sans); display: grid; gap: 12px; }
+.hbar-row { display: grid; grid-template-columns: 56px 1fr 56px; gap: 12px; align-items: center; font-size: 14px; }
+.hbar-label { font-weight: 600; }
+.hbar-track { height: 30px; border-left: 1px solid var(--ink); }
+.hbar { height: 100%; width: var(--w); background: var(--accent); }
+.hbar.muted { background: var(--accent-soft); }
+.hbar-value { color: var(--ink-soft); }
+
+/* ==========================================================
+   SOURCES + AI DISCLOSURE
+   ========================================================== */
+.notes { margin-top: 64px; padding-top: 8px; border-top: 1px solid var(--rule); font-family: var(--sans); }
+.notes h2 { font-size: 20px; margin-top: 1.2em; }
+.notes ul, .notes ol { padding-left: 20px; }
+.notes li, .notes p { font-size: 14px; line-height: 1.55; color: var(--ink-soft); margin-bottom: 6px; }
+.notes details { margin-top: 28px; }
+.notes summary { cursor: pointer; font-weight: 600; font-size: 16px; }
+
+.site-footer { text-align: center; padding: 28px 16px; font-family: var(--sans); font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--rule); }
+
+/* ==========================================================
+   PHONES + small tablets
+   ========================================================== */
+@media (max-width: 720px) {
+  body { font-size: 18px; }
+  .article { padding-top: 36px; }
+  .dek { font-size: 20px; }
+  .pull { font-size: 23px; }
+  .svg-step text { font-size: 18px; }
+}

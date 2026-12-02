@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Heatwaves | EES 022</title>
-  <!-- Shared top bar (keep this) -->
+  <title>Heatwaves and Solar Power | EES 022</title>
+  <meta name="description" content="Heatwaves are getting hotter and more frequent. Solar data from our own class shows how solar power can help.">
+
+  <!-- Fonts: Source Serif 4 for reading, Inter for headings, captions, and labels -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Shared top bar (same on every tab) -->
   <link rel="stylesheet" href="css/nav.css">
-  <!-- TODO (Kang): create css/kang.css and link it here -->
-  <style>
-    /* Temporary placeholder styles. Delete when your real page is ready. */
-    body { margin: 0; font-family: system-ui, sans-serif; background: #f6f7f9; color: #12263a; }
-    .placeholder { max-width: 640px; margin: 96px auto; padding: 0 16px; text-align: center; }
-  </style>
+  <!-- Kang's own styles for this tab -->
+  <link rel="stylesheet" href="css/kang.css">
 </head>
 <body>
 
@@ -29,10 +32,179 @@
     </div>
   </nav>
 
-  <!-- TODO (Kang): replace this placeholder with your article -->
-  <main class="placeholder">
-    <h1>Heatwaves</h1>
-    <p>Kang's tab is coming soon.</p>
-  </main>
+  <article class="article">
+
+    <!-- ================= TITLE BLOCK ================= -->
+    <header class="article-head">
+      <h1>Extreme Weather: Heatwaves and Solar Power</h1>
+      <!-- Dek (summary line) is taken from Kang's own conclusion -->
+      <p class="dek">
+        By installing well angled solar panels and expanding community solar programs, our neighborhoods
+        can use that same summer sun to keep the power on.
+      </p>
+      <p class="byline">By <strong>Kang Feng</strong> <span class="sep">|</span> EES 022 Final Project <span class="sep">|</span> Fall 2026</p>
+    </header>
+
+    <!-- Image 1: lead photo (upload as images/kang-heatwave.jpg) -->
+    <figure class="figure wide" data-label="images/kang-heatwave.jpg">
+      <img src="images/kang-heatwave.jpg" alt="A thermometer reading above 100°F against a blazing orange sky" onerror="this.remove()">
+      <figcaption>Heatwaves are becoming more frequent and more intense in many places. <span class="credit">Image: SciTechDaily</span></figcaption>
+    </figure>
+
+    <!-- ================= INTRO ================= -->
+    <div class="body">
+      <p class="lede">
+        Think about the last time you stepped outside during a mid-July heatwave. The air feels heavy, heat
+        radiates off the asphalt in shimmering waves. You walk toward your car feeling like your head is
+        roasting next to an open oven, and when you finally reach it, you pull your hand back because the
+        door handle is burning hot.
+      </p>
+      <p>
+        Heat waves are becoming more frequent and more intense in many places. One reason is that burning
+        coal, oil, and natural gas releases carbon dioxide. As CO₂ builds up in the atmosphere, it acts like
+        a thicker blanket around Earth, keeping more heat from escaping into space. By burning coal, oil, and
+        natural gas for energy, humans have released huge amounts of carbon dioxide into the air, which acts
+        like a thicker blanket around the Earth and traps heat near the ground.
+      </p>
+      <p>
+        This creates a frustrating cycle: the hotter it gets, the more we run our air conditioners, which
+        forces power plants to burn even more fossil fuels and release more CO₂ into the sky. To break this
+        cycle without giving up summer cooling, we need a cleaner way to power those hot afternoons, and
+        solar data collected right here on campus shows that solar energy can help solve the problem.
+      </p>
+
+      <!-- Visual: the heat cycle, drawn as an SVG -->
+      <figure class="figure">
+        <svg class="cycle-svg" viewBox="0 0 640 250" role="img" aria-label="Diagram of a loop: hotter days lead to more air conditioning, which leads to more fossil fuels burned, which leads to more CO2 in the air, which leads to hotter days.">
+          <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" class="svg-arrowhead" />
+            </marker>
+          </defs>
+          <!-- Four steps placed at the corners of a loop -->
+          <g class="svg-step"><rect x="20"  y="20"  width="220" height="56"/><text x="130" y="54">Hotter days</text></g>
+          <g class="svg-step"><rect x="400" y="20"  width="220" height="56"/><text x="510" y="54">More air conditioning</text></g>
+          <g class="svg-step"><rect x="400" y="174" width="220" height="56"/><text x="510" y="208">More fossil fuels burned</text></g>
+          <g class="svg-step"><rect x="20"  y="174" width="220" height="56"/><text x="130" y="208">More CO₂ in the air</text></g>
+          <!-- Arrows going around the loop clockwise -->
+          <line x1="246" y1="48"  x2="388" y2="48"  class="svg-arrow" marker-end="url(#arrowhead)" />
+          <line x1="510" y1="82"  x2="510" y2="162" class="svg-arrow" marker-end="url(#arrowhead)" />
+          <line x1="394" y1="202" x2="252" y2="202" class="svg-arrow" marker-end="url(#arrowhead)" />
+          <line x1="130" y1="168" x2="130" y2="88"  class="svg-arrow" marker-end="url(#arrowhead)" />
+        </svg>
+        <figcaption>The heat cycle: the hotter it gets, the more fossil fuel electricity we use to stay cool, which makes it hotter still.</figcaption>
+      </figure>
+
+      <!-- ================= THE PROBLEM ================= -->
+      <h2>More than just a hot day</h2>
+      <p>
+        To understand why extreme heatwaves are a serious problem, we have to look beyond just feeling sweaty
+        during the day. Because extra greenhouse gases keep heat from escaping into space, nighttime
+        temperatures are rising even faster than daytime highs in many cities. When the air stays hot
+        overnight, human bodies never get a chance to cool down and recover, which increases the risk of heat
+        exhaustion and heatstroke, especially for older adults, outdoor workers, and families without
+        reliable air conditioning.
+      </p>
+      <p>
+        On really hot afternoons, a lot of people run their AC at the same time. That puts extra pressure on
+        the power grid. If the grid can't keep up, the power can go out right when people need their AC most.
+      </p>
+
+      <!-- ================= CLASS DATA ================= -->
+      <h2>What we measured at Saucon Valley</h2>
+      <p>
+        In class, we measured how much sunlight hit a surface at the Saucon Valley solar facility. On the
+        sunny day we tested, the south facing setup averaged 401.5 W/m², more than twice the north facing
+        average of 165.1 W/m². The west facing setup averaged 321.6 W/m².
+      </p>
+
+      <!-- Visual: average sunlight by direction (bar width = value ÷ 500) -->
+      <figure class="figure">
+        <p class="chart-title">Average sunlight by direction, watts per square meter</p>
+        <div class="hbar-chart" role="img" aria-label="South 401.5, West 321.6, North 165.1 watts per square meter.">
+          <div class="hbar-row"><span class="hbar-label">South</span><div class="hbar-track"><div class="hbar" style="--w: 80.3%"></div></div><span class="hbar-value">401.5</span></div>
+          <div class="hbar-row"><span class="hbar-label">West</span><div class="hbar-track"><div class="hbar" style="--w: 64.3%"></div></div><span class="hbar-value">321.6</span></div>
+          <div class="hbar-row"><span class="hbar-label">North</span><div class="hbar-track"><div class="hbar muted" style="--w: 33.0%"></div></div><span class="hbar-value">165.1</span></div>
+        </div>
+        <figcaption>Data from EES 022 class measurements at the Saucon Valley.</figcaption>
+      </figure>
+
+      <p>
+        The angle made a difference too. When we tilted the setup to 30 degrees, the average was 368.1 W/m².
+        When it faced south at that same angle, the average was 562.7 W/m². Another class got a much lower
+        average of 38.8 W/m² in late October. Based on what we saw, I'd check which way a roof faces and how
+        much sun it gets during the day before putting panels on it.
+      </p>
+
+      <!-- ================= THE SOLUTION ================= -->
+      <h2>Making solar work for everyone</h2>
+      <p>
+        To make this work in real life, towns and cities need to make it easier for people to use solar
+        power. Based on what we measured in class, a south facing setup tilted at about 30 degrees could be a
+        good place to start. West facing roofs could also work if they get enough sun in the afternoon.
+      </p>
+      <p>
+        Since many people rent their homes or have trees blocking sunlight from reaching their roofs,
+        community solar is another option. These programs let residents sign up for a share of a local solar
+        project and get a credit on their electric bills without putting panels on their own roofs. If solar
+        panels supply some of the extra electricity people use for air conditioning during a heat wave, power
+        plants may need to burn less coal or gas.
+      </p>
+      <p>
+        Solar panels make less electricity on cloudy days. Batteries can store extra power from sunny days for
+        later, and better insulation can help homes stay cool without running the AC as much.
+      </p>
+
+      <!-- ================= CONCLUSION ================= -->
+      <h2>Using the summer sun</h2>
+      <p>
+        In conclusion, extreme heatwaves are no longer rare summer surprises, and cooling our homes with
+        fossil fuel electricity only pushes future temperatures higher. The next time July heat makes a car
+        door handle too hot to touch, the sunlight beating down on our streets does not have to be just a
+        health risk.
+      </p>
+      <p class="end">
+        By installing well angled solar panels and expanding community solar programs, our neighborhoods can
+        use that same summer sun to keep the power on, lower carbon emissions, and keep everyone safe and cool.
+      </p>
+    </div>
+
+    <!-- ================= SOURCES + AI DISCLOSURE ================= -->
+    <footer class="body notes">
+      <h2>Sources</h2>
+      <ul>
+        <li>Image: SciTechDaily, <a href="https://scitechdaily.com/most-extreme-heatwaves-ever-recorded-globally-revealed-in-new-research/">"Most Extreme Heatwaves Ever Recorded Globally Revealed in New Research."</a></li>
+        <li>U.S. Energy Information Administration, <a href="https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php">"Photovoltaics and electricity."</a></li>
+        <li>U.S. EPA, <a href="https://www.epa.gov/climatechange-science/extreme-heat">"Extreme Heat."</a></li>
+        <li>Class data: <a href="https://docs.google.com/spreadsheets/d/1zQ2ULDwsioaAWu_DxITiEVLuqD6vDVMiUUwUqsRpoZ4/edit?gid=1993366227#gid=1993366227">EES 022 Saucon Valley sunlight measurements</a>.</li>
+      </ul>
+
+      <details>
+        <summary>AI disclosure</summary>
+        <p>
+          I used Google Gemini during the drafting process, brainstorming the structure, checking calculations
+          from the class Excel, and reviewing my grammar. All core arguments, and final written content are my
+          own work.
+        </p>
+        <p>Prompts used (in chronological order):</p>
+        <ol>
+          <li>"Help me brainstorm an outline for a 2-page newspaper editorial for a general audience connecting atmospheric carbon loading, extreme summer heatwaves, and solar power."</li>
+          <li>"What are some simple, everyday ways to explain the greenhouse effect and why warmer nighttime temperatures during heatwaves are dangerous without using heavy scientific jargon?"</li>
+          <li>"Verify my mean solar irradiance calculations (in W/m^2) by panel orientation (North, South, East, West) and tilt angle (0, 30, 45, 60 degrees) from our EES 022 Saucon Valley solar facility Excel dataset, comparing the sunny September measurements with the overcast October dataset."</li>
+          <li>"Check my draft paragraph about our Saucon Valley solar irradiance measurements for grammar, unit consistency, and clarity."</li>
+          <li>"Proofread my draft paragraphs on rooftop solar panels tilted at 30 degrees and community solar programs for grammar and natural flow for a general newspaper reader."</li>
+          <li>"Check the formatting of my references and credits section, including our EES 022 course dataset and background sources on heatwaves and solar energy."</li>
+        </ol>
+        <p>
+          Web page: this page's layout, heat cycle diagram, and chart were built by teammate Julio Goitia using
+          Claude Opus 5.5 (Anthropic), from the article text above. The article's writing is my own.
+        </p>
+      </details>
+    </footer>
+  </article>
+
+  <footer class="site-footer">
+    <p>EES 022 Final Project · Lehigh University · Fall 2026</p>
+  </footer>
 </body>
 </html>
