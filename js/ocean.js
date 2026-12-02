@@ -67,6 +67,7 @@ const KWH_PER_M2 = 88;             // kWh per m² of panel per year (Lab 12 desi
 const CO2_PER_KWH = 0.000672;      // metric tons CO₂ avoided per kWh (EPA)
 const CO2_PER_CAR = 4.29;          // metric tons CO₂ per car per year (EPA)
 const LEHIGH_KWH = 63750000;       // Lehigh's yearly electricity use
+const OCEAN_SHARE = 0.30;          // the ocean absorbs about 30% of the CO₂ we release (NOAA)
 
 // Grab the calculator's inputs and outputs
 const buildingSelect = document.getElementById("building");
@@ -75,6 +76,7 @@ const areaOut = document.getElementById("area-out");
 const rKwh = document.getElementById("r-kwh");
 const rCo2 = document.getElementById("r-co2");
 const rCars = document.getElementById("r-cars");
+const rOcean = document.getElementById("r-ocean");
 const rShare = document.getElementById("r-share");
 
 // Adds commas: 151985 → "151,985"
@@ -89,11 +91,13 @@ function updateResults(roofArea) {
   const co2 = kwh * CO2_PER_KWH;
   const cars = co2 / CO2_PER_CAR;
   const share = (kwh / LEHIGH_KWH) * 100;
+  const oceanCo2 = co2 * OCEAN_SHARE;   // part of the avoided CO₂ that would have ended up in the ocean
 
   areaOut.textContent = fmt(roofArea);
   rKwh.textContent = fmt(kwh);
   rCo2.textContent = fmt(co2, 1);
   rCars.textContent = fmt(cars);
+  rOcean.textContent = fmt(oceanCo2);
   rShare.textContent = `That's ${fmt(panelArea)} m² of panels, covering about ${fmt(share, 2)}% of Lehigh's yearly electricity.`;
 }
 

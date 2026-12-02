@@ -302,14 +302,17 @@
         <div class="result"><span class="result-num" id="r-kwh">–</span><span class="result-label">kWh per year</span></div>
         <div class="result"><span class="result-num" id="r-co2">–</span><span class="result-label">metric tons of CO₂ avoided per year</span></div>
         <div class="result"><span class="result-num" id="r-cars">–</span><span class="result-label">cars taken off the road</span></div>
+        <!-- Ocean result: spans the full width so it stands out -->
+        <div class="result ocean-result"><span class="result-num" id="r-ocean">–</span><span class="result-label">metric tons of CO₂ the ocean won't have to absorb each year</span></div>
       </div>
       <p class="calc-note" id="r-share"></p>
 
       <figcaption>
         Assumes panels fit on about 60 percent of a roof (vents, edges, and shade take the rest). Electricity
         = panel area × 88 kWh per square meter per year, from my Lab 12 design (63,750,000 kWh ÷ 727,000 m²).
-        CO₂ = kWh × 0.000672 metric tons; cars = CO₂ ÷ 4.29 metric tons per car (EPA). Real output depends on
-        each roof's angle, direction, and shade.
+        CO₂ = kWh × 0.000672 metric tons; cars = CO₂ ÷ 4.29 metric tons per car (EPA). The ocean absorbs about
+        30 percent of the CO₂ we release, so roughly 30 percent of the CO₂ avoided is CO₂ kept out of the ocean.
+        Real output depends on each roof's angle, direction, and shade.
       </figcaption>
     </figure>
 
