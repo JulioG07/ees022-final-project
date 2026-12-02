@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Forest Fires | EES 022</title>
-  <!-- Shared top bar (keep this) -->
+  <title>When Forests Get Too Crowded, Wildfires Get Worse | EES 022</title>
+  <meta name="description" content="Overcrowded forests build up fuel that makes wildfires more frequent and severe. Our class's Lehigh tree survey shows the signs, and careful thinning can help.">
+
+  <!-- Fonts: Source Serif 4 for reading, Inter for headings, captions, and labels (same as every tab) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Shared top bar (same on every tab) -->
   <link rel="stylesheet" href="css/nav.css">
-  <!-- TODO (Jackson): create css/jackson.css and link it here -->
-  <style>
-    /* Temporary placeholder styles. Delete when your real page is ready. */
-    body { margin: 0; font-family: system-ui, sans-serif; background: #f6f7f9; color: #12263a; }
-    .placeholder { max-width: 640px; margin: 96px auto; padding: 0 16px; text-align: center; }
-  </style>
+  <!-- Jackson's own styles for this tab -->
+  <link rel="stylesheet" href="css/jackson.css">
 </head>
 <body>
 
@@ -29,10 +32,265 @@
     </div>
   </nav>
 
-  <!-- TODO (Jackson): replace this placeholder with your article -->
-  <main class="placeholder">
-    <h1>Forest Fires</h1>
-    <p>Jackson's tab is coming soon.</p>
-  </main>
+  <article class="article">
+
+    <!-- ================= TITLE BLOCK ================= -->
+    <header class="article-head">
+      <h1>When forests get too crowded, wildfires get worse</h1>
+      <p class="dek">
+        Packed-in forests pile up the fuel that makes fires more frequent and more severe, and a burning
+        forest sends its stored carbon back into the air. Giving trees a little more room can help.
+      </p>
+      <p class="byline">By <strong>Jackson Valish</strong> <span class="sep">|</span> EES 022 Final Project <span class="sep">|</span> Fall 2026</p>
+    </header>
+
+    <!-- ================= HOOK ================= -->
+    <div class="body">
+      <p class="lede">
+        Forests are one of our strongest tools against climate change. Every tree pulls carbon dioxide (CO₂)
+        out of the air and locks the carbon away in its wood. My teammate Spencer's section,
+        <a href="spencer.html">"Earth's natural CO₂ vacuum is losing power,"</a> shows how much carbon our
+        campus trees are holding right now.
+      </p>
+      <p>
+        But a forest only works as a carbon vacuum if it stays healthy. When too many trees crowd into the
+        same patch of ground, the forest can turn from a carbon store into a fire hazard.
+      </p>
+
+      <!-- ================= THE PROBLEM ================= -->
+      <p class="kicker">The problem</p>
+      <h2 class="first">Too much fuel, not enough room</h2>
+      <p>
+        In a dense, overcrowded forest, trees compete for the same light, water, and space. Many of them stay
+        small and stunted. Dead wood and crowded undergrowth pile up on the forest floor.
+      </p>
+      <p>
+        This buildup has a name: <strong>fuel loading</strong>. It means the amount of burnable
+        material, like dead branches, fallen logs, and thick undergrowth, sitting in a forest. The more fuel
+        a forest holds, the more often fires can start and the more severe they get.
+      </p>
+      <p>
+        That matters for the climate, too. When a forest burns, the carbon it has stored goes back into the
+        atmosphere as CO₂.
+      </p>
+    </div>
+
+    <!-- ================= DIAGRAM: CAUSES AND CONSEQUENCES (built in HTML, no image) ================= -->
+    <figure class="figure wide diagram" id="fire-diagram">
+      <p class="interactive-label">Diagram</p>
+      <h3 class="calc-title">How crowding turns a forest into fuel</h3>
+      <p class="diagram-hint">Tap or click a step to learn more.</p>
+
+      <ol class="flow-steps">
+        <li>
+          <button type="button" class="step" aria-pressed="false" aria-controls="flow-explain"
+                  data-explain="Too many trees grow close together, so every tree has to share the same light, water, and space.">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><g fill="#3f8a4a"><circle cx="9" cy="14" r="7"/><circle cx="20" cy="11" r="8"/><circle cx="31" cy="14" r="7"/></g><g fill="#6b4f35"><rect x="8" y="18" width="2" height="17"/><rect x="19" y="17" width="2.5" height="18"/><rect x="30" y="18" width="2" height="17"/></g><path d="M3 35H37" stroke="#7d756a" stroke-width="2"/></svg>
+            </span>
+            <span class="step-num">1</span>
+            <span class="step-text">Too many trees <small>crowded into one patch of forest</small></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step" aria-pressed="false" aria-controls="flow-explain"
+                  data-explain="With so much competition, many trees stay small and stunted, and some die and fall, adding dead wood to the forest floor.">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><circle cx="13" cy="15" r="6" fill="#8aa36f"/><rect x="12" y="19" width="2" height="16" fill="#6b4f35"/><path d="M22 34L35 25" stroke="#6b4f35" stroke-width="3" stroke-linecap="round"/><path d="M27 31l-1-4M31 28l1-4" stroke="#6b4f35" stroke-width="1.5"/><path d="M3 35H37" stroke="#7d756a" stroke-width="2"/></svg>
+            </span>
+            <span class="step-num">2</span>
+            <span class="step-text">Trees compete and struggle <small>small, stunted, some die</small></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step" aria-pressed="false" aria-controls="flow-explain"
+                  data-explain="Dead wood and thick undergrowth pile up. This buildup of burnable material is called fuel loading.">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><g stroke="#6b4f35" stroke-width="3" stroke-linecap="round"><path d="M6 33L22 27"/><path d="M14 34L32 29"/><path d="M9 29L27 23"/></g><g fill="#8aa36f"><circle cx="30" cy="24" r="4"/><circle cx="35" cy="27" r="3"/><circle cx="6" cy="27" r="3"/></g><path d="M3 35H37" stroke="#7d756a" stroke-width="2"/></svg>
+            </span>
+            <span class="step-num">3</span>
+            <span class="step-text">Fuel builds up <small>fuel loading: dead wood + undergrowth</small></span>
+          </button>
+        </li>
+      </ol>
+
+      <p class="flow-explain" id="flow-explain" aria-live="polite">Tap a step above to see what happens there.</p>
+
+      <!-- The fork: what happens next depends on whether the forest is managed -->
+      <div class="fork" aria-hidden="true"></div>
+      <div class="outcomes">
+        <div class="outcome burn">
+          <p class="outcome-title">Left alone: more fires</p>
+          <p>Fires get more frequent and more severe, and the forest's stored carbon goes back into the air as CO₂.</p>
+        </div>
+        <div class="outcome keep">
+          <p class="outcome-title">Thinned and cared for</p>
+          <p>Less fuel means lower fire risk. Healthier, less crowded trees grow faster and keep absorbing carbon.</p>
+        </div>
+      </div>
+      <figcaption>Crowding leads to fuel loading. Whether that fuel burns depends on how we care for the forest.</figcaption>
+    </figure>
+
+    <!-- ================= OUR DATA ================= -->
+    <div class="body">
+      <p class="kicker">Our data</p>
+      <h2 class="first">What we found in a forest near Lehigh</h2>
+      <p>
+        Our EES 022 class surveyed the trees in a forest near Lehigh. For each tree, we recorded the species
+        and measured its <strong>DBH</strong>, short for "diameter at breast height": how wide the trunk is
+        1.4 meters (about chest height) above the ground. Measuring every tree at the same height makes their
+        sizes easy to compare.
+      </p>
+      <p>
+        Here's what one sample of <span data-fill="total">10</span> trees, which we call the "Lehigh Tree
+        Sample," looks like.
+      </p>
+    </div>
+
+    <!-- Key numbers, worked out from the data by js/jackson.js -->
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><span class="stat-num"><span data-fill="species">6</span></span><span class="stat-label">species in our <span data-fill="total">10</span>-tree sample</span></div>
+      <div class="stat" role="listitem"><span class="stat-num"><span data-fill="small">7</span> of <span data-fill="total">10</span></span><span class="stat-label">trees have trunks under 25 cm wide</span></div>
+      <div class="stat" role="listitem"><span class="stat-num"><span data-fill="mean">26.6</span> cm</span><span class="stat-label">average trunk width (DBH)</span></div>
+    </div>
+
+    <div class="body">
+      <!-- ================= CHART 1: SPECIES ================= -->
+      <figure class="figure chart-figure">
+        <p class="chart-title">Lehigh Tree Sample: trees by species</p>
+        <div class="chart-legend">
+          <span><i class="key native"></i>Native species</span>
+          <span><i class="key invasive"></i>Invasive species</span>
+        </div>
+        <div id="species-chart" class="bar-chart" role="img"
+             aria-label="Bar chart of the 10 trees by species: Tulip tree, 3; Oak, 2; Sugar maple, 2; American beech, 1; Chestnut oak, 1; Norway maple, 1 (invasive)."></div>
+        <figcaption>Six species turned up in just ten trees. One of them, the Norway maple, is invasive in Pennsylvania. The sugar maples are native.</figcaption>
+      </figure>
+
+      <p>
+        A mix of species is worth protecting, which is why careful thinning keeps some of every native
+        species. But one of the six species doesn't belong. The <strong>Norway maple</strong> is
+        listed as invasive by Pennsylvania's Department of Conservation and Natural Resources (DCNR), which
+        describes it as "a common street and lawn tree that frequently escapes cultivation." In other words,
+        it spreads out of yards and into the woods.
+      </p>
+      <p>
+        Not every maple is a problem, though. Red maples and sugar maples are native to Pennsylvania and
+        belong here. The trouble is the Norway maple specifically.
+      </p>
+
+      <!-- ================= CHART 2: TRUNK SIZES ================= -->
+      <figure class="figure chart-figure">
+        <p class="chart-title">Trunk width (DBH) of every tree, largest to smallest</p>
+        <div class="chart-legend">
+          <span><i class="key native"></i>Native species</span>
+          <span><i class="key invasive"></i>Invasive species</span>
+          <span><i class="key avg"></i>Average trunk width</span>
+        </div>
+        <div id="dbh-chart" class="bar-chart dbh" role="img"
+             aria-label="Bar chart of trunk width for each of the 10 trees, largest first: Oak 55 cm, Tulip tree 46 cm, Norway maple 39 cm, Sugar maple 23 cm, Oak 23 cm, Sugar maple 20 cm, Tulip tree 19 cm, Tulip tree 18 cm, American beech 18 cm, Chestnut oak 5 cm. Average 26.6 cm. 7 of 10 trees are under 25 cm."></div>
+        <figcaption>DBH = trunk width 1.4 m above the ground. Only <span data-fill="large">3</span> trees are large (<span data-fill="large-range">39–55</span> cm); the other <span data-fill="small">7</span> are all under 25 cm.</figcaption>
+      </figure>
+
+      <p>
+        Most of the trees in our sample are small. <span data-fill="small">7</span> of the
+        <span data-fill="total">10</span> have trunks under 25 cm wide, and the average is just
+        <span data-fill="mean">26.6</span> cm. Only <span data-fill="large">3</span> trees are big,
+        between <span data-fill="large-range">39–55</span> cm. Lots of small trees packed in around a few big
+        ones, all competing for the same light, water, and space, is a classic sign of a crowded forest.
+      </p>
+
+      <!-- ================= WHAT THE DATA SHOWS ================= -->
+      <aside class="callout" aria-labelledby="data-shows">
+        <h3 id="data-shows">What the data shows</h3>
+        <ul>
+          <li><strong>A few large trees dominate.</strong> Just <span data-fill="large">3</span> trees are much bigger than the rest.</li>
+          <li><strong>Many smaller trees compete.</strong> <span data-fill="small">7</span> of <span data-fill="total">10</span> trees are under 25 cm, fighting for light, water, and space.</li>
+          <li><strong>An invader is already taking up room.</strong> The Norway maple is the <span data-fill="invasive-rank">3rd</span>-biggest tree in our sample, filling space native trees could use.</li>
+        </ul>
+        <p>
+          Thinning out some of the crowded trees and removing the invasive Norway maple would give the native
+          trees room to grow and store more carbon.
+        </p>
+        <p class="callout-limit">
+          <strong>A note on limits:</strong> this is a 10-tree sample. It illustrates what the research
+          describes, but it isn't proof on its own. A bigger survey would tell us more.
+        </p>
+      </aside>
+    </div>
+
+    <!-- ================= THE SOLUTION ================= -->
+    <div class="body">
+      <p class="kicker">The solution</p>
+      <h2 class="first">Give the forest room to breathe</h2>
+      <p>
+        We don't need to leave crowded forests to chance. Active forest management, meaning people
+        carefully looking after a forest instead of leaving it alone, can lower fire risk and keep the
+        forest storing carbon. It comes down to two steps:
+      </p>
+      <ol class="solution-list">
+        <li>
+          <strong>Thin overcrowded stands.</strong> A "stand" is a group of trees growing together. Thinning
+          means removing some of the crowded trees so the rest have more light, water, and space. Good
+          thinning keeps some of every native species, so the forest stays diverse.
+        </li>
+        <li>
+          <strong>Remove invasive species like Norway maple.</strong> Taking out invaders frees up space for
+          the native trees that belong there, like oaks, tulip trees, American beech, and red and sugar
+          maples.
+        </li>
+      </ol>
+      <p>
+        The payoff works twice. With less fuel on the ground, fires are less likely and less severe. And
+        healthier, less crowded trees grow faster, so they keep pulling carbon out of the air instead of
+        losing it to the next fire.
+      </p>
+
+      <!-- ================= TAKEAWAY ================= -->
+      <aside class="takeaway" aria-labelledby="takeaway-title">
+        <h2 id="takeaway-title">The takeaway</h2>
+        <p>
+          Forests are one of our strongest tools against climate change, but only if they're healthy.
+          Preventing overcrowding lowers fire risk and keeps forests pulling carbon out of the air.
+        </p>
+      </aside>
+    </div>
+
+    <!-- ================= SOURCES + AI DISCLOSURE ================= -->
+    <footer class="body notes">
+      <h2>Sources</h2>
+      <h3>Class data</h3>
+      <ol>
+        <li>EES 022 class vegetation survey, "Lehigh Tree Sample": tree species and diameter at breast height (DBH, cm) for 10 trees in a forest near Lehigh University, Fall 2026. Species names standardized for this page.</li>
+      </ol>
+      <h3>Research</h3>
+      <ol start="2">
+        <li>Pennsylvania Department of Conservation and Natural Resources (DCNR). <a href="https://www.pa.gov/agencies/dcnr/conservation/wild-plants/invasive-plants/invasive-plant-fact-sheets">"Invasive Plant Fact Sheets."</a></li>
+        <!-- ===== TODO (Jackson): ADD MORE SOURCES HERE, one <li> per source, then delete the placeholder line ===== -->
+        <li><span class="todo">[Jackson: add more sources here]</span></li>
+        <!-- ===== END OF SOURCES ===== -->
+      </ol>
+
+      <details>
+        <summary>AI disclosure</summary>
+        <p>
+          Web page: this page's layout, diagram, charts, and draft text were built with Claude Opus 5.5
+          (Anthropic) in Claude Code, from the topic outline and class data our team provided.
+        </p>
+        <!-- ===== TODO (Jackson): list the AI tools you used and paste your prompts here, then delete the placeholder line ===== -->
+        <p>Prompts used:</p>
+        <ol>
+          <li><span class="todo">[Jackson: paste your prompts here]</span></li>
+        </ol>
+        <!-- ===== END OF PROMPTS ===== -->
+      </details>
+    </footer>
+  </article>
+
+  <footer class="site-footer">
+    <p>EES 022 Final Project · Lehigh University · Fall 2026</p>
+  </footer>
+
+  <script src="js/jackson.js"></script>
 </body>
 </html>
