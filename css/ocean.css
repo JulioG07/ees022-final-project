@@ -247,6 +247,14 @@ figcaption {
 .result:first-child { border-left: 0; padding-left: 0; }
 .result-num { display: block; font-size: 34px; font-weight: 700; letter-spacing: -0.02em; color: var(--accent); }
 .result-label { display: block; font-size: 13px; line-height: 1.4; color: var(--ink-soft); }
+/* Ocean result: full-width row under the other three, number and label side by side */
+.result.ocean-result {
+  grid-column: 1 / -1;
+  display: flex; align-items: baseline; gap: 14px;
+  border-left: 0; padding: 16px 0 4px;
+  border-top: 1px solid var(--rule);
+}
+.ocean-result .result-label { font-size: 16px; color: var(--ink); }
 .calc-note { font-size: 15px; margin: 14px 0 0; }
 
 /* ==========================================================
