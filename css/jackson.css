@@ -1,0 +1,415 @@
+/* ==========================================================
+   jackson.css — Jackson's tab: "When forests get too crowded"
+   Built to match the other tabs (ocean.css, spencer.css): same
+   long-form magazine layout, fonts, captions, and boxes. The
+   accent color is ember orange, for fire.
+   ========================================================== */
+
+/* ---------- Colors + sizes (change them here) ---------- */
+:root {
+  --ink: #1b1b1b;          /* main text: near-black */
+  --ink-soft: #5c5c5c;     /* captions, labels */
+  --rule: #dcdcdc;         /* thin divider lines */
+  --accent: #9a3b17;       /* ember: links, headings, highlights */
+  --accent-soft: #fbece4;  /* pale ember background */
+  --native: #3f8a4a;       /* chart bars: native species */
+  --native-soft: #eaf2ea;
+  --invasive: #c4541c;     /* chart bars: invasive species (also striped) */
+  --column: 680px;         /* reading width */
+  --wide: 1040px;          /* width of the diagram */
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.7;
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: #6e2a10; }
+
+/* Clear keyboard focus ring on everything you can tab to */
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #e7b040;
+  outline-offset: 2px;
+}
+
+/* ---------- Layout: everything centers in the page ---------- */
+.article { padding: 56px 16px 80px; }
+.article-head,
+.body,
+.figure,
+.stats { max-width: var(--column); margin-left: auto; margin-right: auto; }
+.figure.wide { max-width: var(--wide); }
+
+/* ==========================================================
+   TITLE BLOCK
+   ========================================================== */
+.article-head { margin-bottom: 40px; }
+.article-head h1 {
+  font-family: var(--sans);
+  font-size: clamp(34px, 5.5vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+.dek { font-size: 23px; line-height: 1.5; color: #3a3a3a; margin: 0 0 24px; }
+.byline {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--ink-soft);
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  margin: 0;
+}
+.byline strong { color: var(--ink); font-weight: 600; }
+.byline .sep { margin: 0 8px; color: var(--rule); }
+
+/* ==========================================================
+   BODY TEXT
+   ========================================================== */
+.body p { margin: 0 0 1.2em; }
+
+/* Small label above each main section: "The problem", "Our data"... */
+.kicker {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 2.6em 0 0.2em !important;
+}
+
+/* Drop cap on the very first paragraph */
+.lede::first-letter {
+  float: left;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 4.1em;
+  line-height: 0.85;
+  margin: 0.06em 0.1em 0 0;
+  color: var(--accent);
+}
+
+.body h2 {
+  font-family: var(--sans);
+  font-size: 27px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin: 2.2em 0 0.7em;
+}
+.body h2.first { margin-top: 0; }
+.notes h3 {
+  font-family: var(--sans);
+  font-size: 15px;
+  margin: 1.6em 0 0.4em;
+}
+
+.solution-list { padding-left: 1.4em; margin: 0 0 1.4em; }
+.solution-list li { margin-bottom: 0.6em; padding-left: 0.2em; }
+.solution-list li::marker { font-family: var(--sans); font-weight: 700; color: var(--accent); }
+
+/* ==========================================================
+   KEY NUMBERS ROW
+   ========================================================== */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 8px;
+  margin-bottom: 40px;
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--sans);
+}
+.stat { padding: 16px 16px 14px; border-left: 1px solid var(--rule); }
+.stat:first-child { border-left: 0; padding-left: 0; }
+.stat-num { display: block; font-size: 42px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; color: var(--accent); }
+.stat-label { display: block; font-size: 14px; line-height: 1.4; color: var(--ink-soft); margin-top: 4px; }
+
+/* ==========================================================
+   FIGURES + CAPTIONS
+   ========================================================== */
+.figure { margin-top: 44px; margin-bottom: 44px; }
+.body .figure { margin-top: 36px; margin-bottom: 36px; }
+figcaption {
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-top: 10px;
+}
+
+/* ==========================================================
+   DIAGRAM: HOW CROWDING TURNS A FOREST INTO FUEL
+   ========================================================== */
+.diagram {
+  font-family: var(--sans);
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding: 18px 0 20px;
+}
+.interactive-label { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin: 0 0 4px; }
+.calc-title { font-family: var(--sans); font-size: 24px; line-height: 1.25; margin: 0 0 16px; }
+.diagram-hint { font-size: 14px; color: var(--ink-soft); margin: -12px 0 18px; }
+
+.flow-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.flow-steps li { position: relative; }
+/* Arrow between steps */
+.flow-steps li + li::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 50%;
+  width: 20px;
+  height: 2px;
+  background: var(--accent);
+}
+.flow-steps li + li::after {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: calc(50% - 5px);
+  border-left: 8px solid var(--accent);
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+}
+
+.step {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 4px 10px;
+  text-align: left;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ink);
+  background: #fff;
+  border: 2px solid var(--rule);
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+.step:hover { border-color: var(--accent); transform: translateY(-2px); }
+.step[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.step-icon { grid-row: 1 / span 2; width: 44px; height: 44px; }
+.step-icon svg { width: 100%; height: 100%; }
+.step-num { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: 0.06em; }
+.step-num::before { content: "STEP "; }
+.step-text { font-weight: 600; }
+.step-text small { display: block; font-weight: 400; font-size: 13px; color: var(--ink-soft); }
+
+.flow-explain {
+  min-height: 3em;
+  margin: 18px 0 0;
+  padding: 12px 16px;
+  background: #f6f5f2;
+  border-radius: 6px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* The fork: one line down, splitting left (fire) and right (thinned) */
+.fork { position: relative; height: 44px; margin: 0 25%; }
+.fork::before { content: ""; position: absolute; left: 50%; top: 0; width: 2px; height: 22px; background: var(--ink-soft); }
+.fork::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 22px; height: 22px;
+  border: 2px solid var(--ink-soft); border-bottom: 0;
+}
+.outcomes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.outcome { border-radius: 8px; padding: 14px 16px; font-size: 15px; line-height: 1.5; }
+.outcome p { margin: 0; }
+.outcome .outcome-title { font-weight: 700; font-size: 16px; margin-bottom: 4px; }
+.outcome.burn { background: var(--accent-soft); border-top: 4px solid var(--accent); }
+.outcome.burn .outcome-title { color: var(--accent); }
+.outcome.keep { background: var(--native-soft); border-top: 4px solid #2f6b3a; }
+.outcome.keep .outcome-title { color: #2f6b3a; }
+
+/* ==========================================================
+   BAR CHARTS (built by jackson.js)
+   ========================================================== */
+.chart-title { font-family: var(--sans); font-size: 17px; font-weight: 700; margin: 0 0 12px; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 18px; margin: 0 0 14px; font-family: var(--sans); font-size: 13px; color: var(--ink-soft); }
+.key { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; border-radius: 2px; }
+.key.native { background: var(--native); }
+.key.invasive { background: repeating-linear-gradient(45deg, var(--invasive) 0 3px, #f0b08e 3px 5px); }
+.key.avg { width: 0; height: 14px; border-left: 2px dashed var(--ink); border-radius: 0; }
+
+/* Width of the label column, and room kept free for the value text after each bar */
+.bar-chart {
+  --label: 150px;
+  --gap: 14px;
+  --value-room: 130px;
+  position: relative;
+  font-family: var(--sans);
+  border-top: 1px solid var(--rule);
+}
+.bar-row {
+  display: grid;
+  grid-template-columns: var(--label) 1fr;
+  gap: var(--gap);
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.bar-label { font-size: 14px; font-weight: 600; line-height: 1.3; }
+.bar-label small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 12px; }
+.bar-row.invasive .bar-label { color: var(--accent); }
+.bar-track { display: flex; align-items: center; gap: 8px; min-height: 22px; }
+.hbar {
+  display: block;
+  flex-shrink: 0;
+  height: 16px;
+  border-radius: 0 4px 4px 0;
+  width: 0;
+  transition: width 0.9s cubic-bezier(.2,.7,.2,1);
+}
+.hbar.native { background: var(--native); }
+/* Invasive bar is striped, so it stands out without relying on color alone */
+.hbar.invasive { background: repeating-linear-gradient(45deg, var(--invasive) 0 6px, #f0b08e 6px 9px); }
+.bar-value { font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* Value labels sit above the dashed average line so it never runs through a number */
+.dbh .bar-value { position: relative; z-index: 1; background: #fff; padding: 0 4px; margin-left: -4px; }
+.tag {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* DBH chart: group headings + the dashed average line */
+.bar-chart.dbh { padding-bottom: 30px; }
+.bar-group {
+  position: relative;
+  z-index: 1;               /* sits above the average line */
+  margin: 0;
+  padding: 12px 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.bar-group { background: #fff; }
+.bar-group.small { border-top: 2px solid var(--ink); margin-top: 6px; }
+.avg-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  /* label column + gap + the average's share of the bar space */
+  left: calc(var(--label) + var(--gap) + (100% - var(--label) - var(--gap) - var(--value-room)) * var(--avgf, 0));
+  border-left: 2px dashed var(--ink);
+  pointer-events: none;
+}
+.avg-line span {
+  position: absolute;
+  bottom: 4px;
+  left: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #fff;
+  padding: 0 4px;
+}
+
+/* ==========================================================
+   "WHAT THE DATA SHOWS" CALLOUT
+   ========================================================== */
+.callout {
+  font-family: var(--sans);
+  background: #f6f5f2;
+  border-top: 4px solid var(--accent);
+  border-radius: 0 0 8px 8px;
+  padding: 18px 22px 8px;
+  margin: 2em 0;
+}
+.callout h3 { font-size: 19px; margin: 0 0 10px; }
+.callout ul { margin: 0 0 14px; padding-left: 20px; }
+.callout li { font-size: 16px; line-height: 1.5; margin-bottom: 8px; }
+.body .callout p { font-size: 16px; line-height: 1.55; margin: 0 0 12px; }
+.body .callout .callout-limit { font-size: 14px; color: var(--ink-soft); border-top: 1px solid var(--rule); padding-top: 10px; }
+
+/* ==========================================================
+   TAKEAWAY
+   ========================================================== */
+.takeaway {
+  margin: 2.4em 0 1em;
+  padding: 22px 24px;
+  background: #8a3514;
+  color: #fff;
+  border-radius: 8px;
+}
+.body .takeaway h2 { color: #fff; margin: 0 0 0.4em; font-size: 24px; }
+.takeaway p { margin: 0 !important; font-size: 20px; line-height: 1.5; }
+
+/* ==========================================================
+   SOURCES + AI DISCLOSURE
+   ========================================================== */
+.notes { margin-top: 64px; padding-top: 8px; border-top: 1px solid var(--rule); font-family: var(--sans); }
+.notes h2 { font-size: 20px; margin-top: 1.2em; }
+.notes ul, .notes ol { padding-left: 24px; }
+.notes li { overflow-wrap: anywhere; }
+.notes li, .notes p { font-size: 14px; line-height: 1.55; color: var(--ink-soft); margin-bottom: 6px; }
+.notes details { margin-top: 28px; }
+.notes summary { cursor: pointer; font-weight: 600; font-size: 16px; }
+/* Yellow highlight so unfinished placeholders are impossible to miss */
+.todo { background: #fff3b0; color: #5a4a00; padding: 1px 4px; border-radius: 3px; }
+
+.site-footer { text-align: center; padding: 28px 16px; font-family: var(--sans); font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--rule); }
+
+/* ==========================================================
+   PHONES + small tablets
+   ========================================================== */
+@media (max-width: 860px) {
+  /* Diagram steps stack top-to-bottom with arrows pointing down */
+  .flow-steps { grid-template-columns: 1fr; gap: 26px; }
+  .flow-steps li + li::before { left: 50%; top: -22px; width: 2px; height: 16px; }
+  .flow-steps li + li::after {
+    left: calc(50% - 5px); top: -10px;
+    border-left: 6px solid transparent; border-right: 6px solid transparent;
+    border-top: 8px solid var(--accent); border-bottom: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 18px; }
+  .article { padding-top: 36px; }
+  .dek { font-size: 20px; }
+  .stats { grid-template-columns: 1fr; }
+  .stat { border-left: 0; padding-left: 0; border-bottom: 1px solid var(--rule); }
+  .stat:last-child { border-bottom: 0; }
+  .stat-num { font-size: 34px; }
+  .bar-chart { --label: 104px; --gap: 10px; --value-room: 112px; }
+  .bar-label { font-size: 13px; }
+  .outcomes { gap: 12px; }
+  .outcome { font-size: 14px; padding: 12px; }
+  .takeaway p { font-size: 18px; }
+}
+
+/* People who turn off animations in their device settings get none */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
