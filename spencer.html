@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trees | EES 022</title>
-  <!-- Shared top bar (keep this) -->
+  <title>Earth's Natural CO2 Vacuum Is Losing Power | EES 022</title>
+  <meta name="description" content="Forests soak up nearly a third of our carbon pollution. Our class measured 87 trees at Lehigh to see where that carbon is stored, and how to keep it there.">
+
+  <!-- Fonts: Source Serif 4 for reading, Inter for headings, captions, and labels (same as every tab) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Shared top bar (same on every tab) -->
   <link rel="stylesheet" href="css/nav.css">
-  <!-- TODO (Spencer): create css/spencer.css and link it here -->
-  <style>
-    /* Temporary placeholder styles. Delete when your real page is ready. */
-    body { margin: 0; font-family: system-ui, sans-serif; background: #f6f7f9; color: #12263a; }
-    .placeholder { max-width: 640px; margin: 96px auto; padding: 0 16px; text-align: center; }
-  </style>
+  <!-- Spencer's own styles for this tab -->
+  <link rel="stylesheet" href="css/spencer.css">
 </head>
 <body>
 
@@ -29,10 +32,429 @@
     </div>
   </nav>
 
-  <!-- TODO (Spencer): replace this placeholder with your article -->
-  <main class="placeholder">
-    <h1>Trees</h1>
-    <p>Spencer's tab is coming soon.</p>
-  </main>
+  <!-- Hidden drawings reused by the interactives (a sapling icon) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="sapling-icon" viewBox="0 0 20 24">
+      <rect x="9" y="12" width="2" height="11" rx="1" fill="#6b4f35"/>
+      <path d="M10 14 C4 14 2 9 3 5 C7 5 10 8 10 14 Z" fill="#3f8a4a"/>
+      <path d="M10 12 C16 12 18 7 17 3 C13 3 10 6 10 12 Z" fill="#2f6b3a"/>
+    </symbol>
+  </svg>
+
+  <article class="article">
+
+    <!-- ================= TITLE BLOCK ================= -->
+    <header class="article-head">
+      <h1>Earth's natural CO₂ vacuum is losing power</h1>
+      <p class="dek">
+        Forests quietly pull nearly a third of our carbon pollution out of the air. Our class measured
+        87 trees in the Lehigh woods to see where that carbon is stored, and what it takes to keep it there.
+      </p>
+      <p class="byline">By <strong>Spencer Motelson</strong> <span class="sep">|</span> EES 022 Final Project <span class="sep">|</span> Fall 2026</p>
+    </header>
+
+    <!-- Image 1 of 3: lead photo (not lazy-loaded, it is at the top of the page) -->
+    <figure class="figure wide photo" data-label="images/hero.jpg">
+      <img src="images/hero.jpg" alt="Oak trees with autumn leaves in an eastern U.S. hardwood forest" width="1200" height="900" onerror="this.remove()">
+      <figcaption>Every one of these trunks is a storage tank for carbon. Oak forest in autumn, Harpers Ferry National Historical Park. <span class="credit">Photo: NPS / Milo Pyne, courtesy of NatureServe (CC BY-NC 4.0).</span></figcaption>
+    </figure>
+
+    <!-- ================= THE PROBLEM ================= -->
+    <div class="body">
+      <p class="kicker">The problem</p>
+      <h2 class="first">Nature's free cleanup crew is slowing down</h2>
+      <p class="lede">
+        Trees take CO₂ out of the air and lock the carbon away in their wood. In a typical year, forests
+        and other plants absorb roughly 30% of the carbon people release by burning fossil fuels. Nature
+        cleans up nearly a third of our pollution for free.
+      </p>
+      <p>
+        But that service is weakening. During 2023 and 2024,
+        <a href="jackson.html">extreme fires</a> cut what forests absorbed to about a quarter of normal.
+      </p>
+      <p>
+        When forests are cut or burned, the stored carbon goes back into the air, so a forest can flip
+        from cleaning up CO₂ to adding it. If forests stop absorbing CO₂, more of our emissions stay in
+        the atmosphere and warming speeds up.
+      </p>
+      <p>
+        That makes protecting forests one of the cheapest climate tools we have.
+      </p>
+    </div>
+
+    <!-- ================= DIAGRAM: HOW A TREE STORES CARBON (built in HTML, no image) ================= -->
+    <figure class="figure wide diagram" id="carbon-diagram">
+      <p class="interactive-label">Diagram</p>
+      <h3 class="calc-title">How a tree stores carbon</h3>
+      <p class="diagram-hint">Tap or click a step to learn more.</p>
+
+      <ol class="flow-steps">
+        <li>
+          <button type="button" class="step" aria-pressed="false" aria-controls="flow-explain"
+                  data-explain="Burning fossil fuels in cars and power plants, and burning wood, adds CO₂ to the air we all share.">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><path d="M11 29a7 7 0 0 1 1-14 9 9 0 0 1 17 2 6 6 0 0 1 0 12z" fill="#e4e1db" stroke="#7d756a" stroke-width="2"/><text x="20" y="26" text-anchor="middle" font-size="9" font-weight="700" fill="#3a3a3a" font-family="Inter, sans-serif">CO₂</text></svg>
+            </span>
+            <span class="step-num">1</span>
+            <span class="step-text">CO₂ in the air <small>from cars, power plants, burning</small></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step" aria-pressed="false" aria-controls="flow-explain"
+                  data-explain="Leaves pull CO₂ in from the air and use the energy in sunlight to work with it. This is called photosynthesis.">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><circle cx="31" cy="9" r="5" fill="#e7b040"/><path d="M8 33C8 18 18 10 32 12C32 26 22 34 8 33Z" fill="#3f8a4a"/><path d="M8 33L24 18" stroke="#ffffff" stroke-width="1.6"/></svg>
+            </span>
+            <span class="step-num">2</span>
+            <span class="step-text">Leaves take in CO₂ and sunlight <small>photosynthesis</small></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step" aria-pressed="false" aria-controls="flow-explain"
+                  data-explain="The tree turns that carbon into sugar, then uses the sugar as building material for new wood as it grows.">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="#d9b98f" stroke="#6b4f35" stroke-width="2"/><circle cx="20" cy="20" r="10" fill="none" stroke="#a7825a" stroke-width="1.5"/><circle cx="20" cy="20" r="5" fill="none" stroke="#a7825a" stroke-width="1.5"/></svg>
+            </span>
+            <span class="step-num">3</span>
+            <span class="step-text">Carbon becomes sugar, then wood</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step" aria-pressed="false" aria-controls="flow-explain"
+                  data-explain="About half of a tree's dry wood is carbon, held in its trunk, branches and roots, with more stored in the soil around it.">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><circle cx="20" cy="11" r="9" fill="#3f8a4a"/><rect x="17" y="14" width="6" height="14" fill="#6b4f35"/><path d="M4 28H36" stroke="#7d756a" stroke-width="2"/><path d="M20 28L12 37M20 28L28 37M20 28V38" stroke="#6b4f35" stroke-width="2" fill="none"/></svg>
+            </span>
+            <span class="step-num">4</span>
+            <span class="step-text">Stored in trunk, branches, roots and soil</span>
+          </button>
+        </li>
+      </ol>
+
+      <p class="flow-explain" id="flow-explain" aria-live="polite">Tap a step above to see what happens there.</p>
+
+      <!-- The fork: what happens to that stored carbon next -->
+      <div class="fork" aria-hidden="true"></div>
+      <div class="outcomes">
+        <div class="outcome keep">
+          <p class="outcome-title">Tree protected</p>
+          <p>The carbon stays locked away for decades or even centuries.</p>
+        </div>
+        <div class="outcome release">
+          <p class="outcome-title">Tree cut, burned, or rots</p>
+          <p>The carbon goes back into the air as CO₂. <a href="jackson.html">Read about forest fire risk →</a></p>
+        </div>
+      </div>
+      <figcaption>A tree is a slow pump that moves carbon from the air into wood. What happens to the tree decides whether that carbon stays put.</figcaption>
+    </figure>
+
+    <!-- ================= OUR DATA ================= -->
+    <div class="body">
+      <p class="kicker">Our data</p>
+      <h2 class="first">We measured 87 trees on campus</h2>
+      <p>
+        On September 10, 2026, EES 022 Section 061 students measured the trunks of 87 trees in the Lehigh
+        University woods (around 40.60° N, 75.38° W). Each trunk was measured 1.4 meters (about chest
+        height) above the ground.
+      </p>
+
+      <!-- Image 2 of 3 -->
+      <figure class="figure inset photo" data-label="images/measuring.jpg">
+        <img src="images/measuring.jpg" alt="Students measure a tree trunk at chest height with a tape" width="1600" height="1200" loading="lazy" onerror="this.remove()">
+        <figcaption>Students measuring trunk diameter at breast height, Seney National Wildlife Refuge. <span class="credit">Photo: Mark Wilson/USFWS (public domain).</span></figcaption>
+      </figure>
+
+      <p>We turned each trunk size into stored CO₂ in three steps:</p>
+      <ol class="steps-list">
+        <li>Estimate the tree's above-ground weight from its trunk diameter, using a U.S. Forest Service equation for mixed hardwoods (Jenkins et al. 2003).</li>
+        <li>About half of dry wood is carbon.</li>
+        <li>Each kilogram of carbon equals 3.67 kilograms of CO₂.</li>
+      </ol>
+    </div>
+
+    <!-- Key results as big numbers -->
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><span class="stat-num">87</span><span class="stat-label">trees measured in the Lehigh woods</span></div>
+      <div class="stat" role="listitem"><span class="stat-num">47</span><span class="stat-label">tonnes of CO₂ stored above ground in those trees</span></div>
+      <div class="stat" role="listitem"><span class="stat-num">77%</span><span class="stat-label">of that CO₂ is held by just the 8 biggest trees</span></div>
+    </div>
+
+    <div class="body">
+      <p>
+        The average trunk was about 16 cm across. But size matters far more than you might guess: a tree
+        4 times wider stores about 30 times more CO₂. A 10 cm tree holds about 47 kg, while a 40 cm tree
+        holds about 1,463 kg.
+      </p>
+      <p>
+        That's why a handful of trees do most of the work. The 8 biggest trees (about 9% of all the trees)
+        hold about 77% of the stored CO₂. The 47 smallest trees, more than half of the total, hold under 2%.
+      </p>
+
+      <details class="method-note">
+        <summary>About the measurements</summary>
+        <p>
+          The class spreadsheet labels the column "diameter," but some values (up to 269 cm) are too large
+          for these woods. So we treated them as circumference (the distance around the trunk) and divided
+          by pi (π) to get the diameter.
+        </p>
+        <p>
+          If they really were diameters, the total would be about 805 tonnes and the biggest 15 trees (17%)
+          would hold 87% of it. The conclusion is the same either way: a few big trees hold most of the carbon.
+        </p>
+      </details>
+
+      <!-- ================= CHART 1 (required): bars are drawn by js/spencer.js ================= -->
+      <figure class="figure chart-figure">
+        <p class="chart-title">A few big trees hold most of the carbon</p>
+        <div class="chart-legend">
+          <span><i class="key trees"></i>% of trees</span>
+          <span><i class="key co2"></i>% of stored CO₂</span>
+        </div>
+        <div id="size-chart" class="size-chart" role="img"
+             aria-label="Bar chart by trunk size. Under 10 cm: 54% of trees, 1.7% of stored CO2. 10 to 20 cm: 18% of trees, 4.4% of CO2. 20 to 40 cm: 18% of trees, 16.6% of CO2. 40 to 80 cm: 8% of trees, 56.6% of CO2. Over 80 cm: 1% of trees, 20.7% of CO2."></div>
+        <figcaption>In our survey of 87 trees in the Lehigh woods, the 8 biggest trees (about 9%) held about 77% of the stored CO₂. Size groups use trunk diameter.</figcaption>
+      </figure>
+    </div>
+
+    <!-- ================= INTERACTIVE 1: CALCULATOR ================= -->
+    <figure class="figure interactive" id="calc">
+      <p class="interactive-label">Interactive</p>
+      <h3 class="calc-title">How much CO₂ is in this tree?</h3>
+      <p class="calc-intro">
+        Wrap a tape measure around a tree trunk at chest height, type the number in, and see how much CO₂
+        that tree has pulled out of the air.
+      </p>
+
+      <div class="calc-grid">
+        <div class="calc-controls">
+          <fieldset class="toggle">
+            <legend>How did you measure?</legend>
+            <label><input type="radio" name="measure-mode" value="diameter" checked> <span>I measured across (diameter)</span></label>
+            <label><input type="radio" name="measure-mode" value="circumference"> <span>I measured around the trunk (circumference)</span></label>
+          </fieldset>
+
+          <div class="field">
+            <label for="trunk-slider" id="trunk-label">Trunk diameter (cm)</label>
+            <div class="slider-row">
+              <input type="range" id="trunk-slider" min="5" max="100" step="1" value="20" aria-describedby="trunk-range">
+              <input type="number" id="trunk-number" min="5" max="100" step="any" value="20" inputmode="decimal" aria-labelledby="trunk-label">
+              <span class="unit" aria-hidden="true">cm</span>
+            </div>
+            <p class="range-note" id="trunk-range">5 to 100 cm</p>
+          </div>
+
+          <div class="calc-output" aria-live="polite">
+            <p class="out-line">This tree stores about</p>
+            <p class="out-big"><span id="out-kg">262</span> <span class="out-unit">kg of CO₂</span></p>
+            <p class="out-tonnes" id="out-tonnes"></p>
+            <p class="out-sub" id="out-saplings">That's as much as 6 ten-centimeter saplings.</p>
+          </div>
+        </div>
+
+        <!-- Simple tree that grows with the number -->
+        <div class="calc-tree">
+          <svg viewBox="0 0 200 220" role="img" aria-labelledby="tree-desc" id="grow-tree">
+            <title id="tree-desc">A drawing of a tree that gets wider and taller as the trunk size goes up</title>
+            <ellipse cx="100" cy="211" rx="80" ry="6" fill="#e9e4dc"/>
+            <rect id="tree-trunk" class="tree-part" x="-0.5" y="0" width="1" height="1" fill="#6b4f35"/>
+            <g id="tree-canopy" class="tree-part">
+              <circle cx="-28" cy="4" r="26" fill="#3f8a4a"/>
+              <circle cx="28" cy="4" r="26" fill="#3f8a4a"/>
+              <circle cx="0" cy="-18" r="34" fill="#2f6b3a"/>
+              <circle cx="0" cy="12" r="24" fill="#357a42"/>
+            </g>
+            <line x1="20" y1="210" x2="180" y2="210" stroke="#7d756a" stroke-width="2"/>
+          </svg>
+          <p class="tree-caption" id="tree-caption">Diameter: 20 cm</p>
+        </div>
+      </div>
+
+      <figcaption>
+        Uses the same formula as all our charts: weight from trunk diameter (Jenkins et al. 2003), × 0.5 for
+        carbon, × 3.67 for CO₂. Circumference is turned into diameter by dividing by π. Above-ground wood only.
+      </figcaption>
+    </figure>
+
+    <!-- ================= WIDTH MATTERS: CHART 2 + INTERACTIVE 3 ================= -->
+    <div class="body">
+      <h2>Why big trees matter so much</h2>
+      <p>
+        Stored carbon does not grow in a straight line with trunk width. In the formula we used, doubling
+        a trunk's width multiplies its stored CO₂ by about 5.6.
+      </p>
+
+      <!-- CHART 2: line chart drawn by js/spencer.js -->
+      <figure class="figure chart-figure">
+        <p class="chart-title">Double the width, about 5.6 times the carbon</p>
+        <div class="chart-wrap" id="curve-chart" role="img"
+             aria-label="Line chart of CO2 stored by trunk diameter. 5 cm: 8 kg. 10 cm: 47 kg. 20 cm: 262 kg. 40 cm: 1,463 kg. 60 cm: 4,005 kg. 80 cm: 8,183 kg. The curve bends sharply upward."></div>
+        <figcaption>CO₂ stored by one tree, by trunk diameter. A 20 cm tree holds 262 kg; a 40 cm tree holds 1,463 kg.</figcaption>
+      </figure>
+
+      <p>
+        You can see the same curve in our own trees. Each dot below is one tree our class measured.
+      </p>
+    </div>
+
+    <!-- INTERACTIVE 3: scatter plot of our 87 trees -->
+    <figure class="figure interactive" id="explore">
+      <p class="interactive-label">Interactive</p>
+      <h3 class="calc-title">Explore our 87 trees</h3>
+      <p class="calc-intro">Hover over or tap a tree for details. Pick a survey table to highlight its trees.</p>
+
+      <div class="table-filter" role="group" aria-label="Highlight trees from one survey table" id="table-filter"></div>
+      <div class="chart-wrap" id="scatter-chart" role="img"
+           aria-label="Scatter plot of all 87 trees. Most trees are under 20 cm wide and hold under 300 kg of CO2. A few trees between 40 and 86 cm wide each hold thousands of kilograms. The dots follow the formula curve."></div>
+
+      <details class="data-view">
+        <summary>See all 87 trees as a table</summary>
+        <div class="table-scroll">
+          <table class="data-table" id="tree-table">
+            <thead><tr><th scope="col">Table</th><th scope="col">Species</th><th scope="col">Measured around (cm)</th><th scope="col">Diameter (cm)</th><th scope="col">CO₂ stored (kg)</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+
+      <figcaption>
+        One mark per tree, sorted by survey table (1 to 6), each with its own color and shape. Diameter =
+        measured circumference ÷ π. The gray line is the formula.
+      </figcaption>
+    </figure>
+
+    <!-- ================= THE SOLUTION ================= -->
+    <div class="body">
+      <p class="kicker">The solution</p>
+      <h2 class="first">Protect big, old trees first, then replant</h2>
+      <p>
+        This solution relies on a natural process that's free, plus human effort to protect and replant
+        forests.
+      </p>
+      <ol class="solution-list">
+        <li>
+          <strong>Protect mature trees and old forests.</strong> Our data shows a few big trees hold most of
+          the carbon. Cutting one large tree releases decades of stored carbon that new saplings would take
+          many decades to recapture.
+        </li>
+        <li>
+          <strong>Replant cleared land with native trees</strong> found in our survey: oaks, tulip trees,
+          birches, maples, and hickories.
+        </li>
+        <li>
+          <strong>Keep forests healthy</strong> so they don't burn or die and release their carbon.
+          <a href="jackson.html">See Jackson's section on forest maintenance.</a>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Image 3 of 3 -->
+    <figure class="figure photo" data-label="images/sapling.jpg">
+      <img src="images/sapling.jpg" alt="Volunteers planting tree seedlings in Pennsylvania" width="1600" height="1067" loading="lazy" onerror="this.remove()">
+      <figcaption>Volunteers planting seedlings at Flight 93 National Memorial, Pennsylvania. <span class="credit">Photo: National Park Service (public domain).</span></figcaption>
+    </figure>
+
+    <!-- ================= INTERACTIVE 2: CUT ONE OR PLANT MANY ================= -->
+    <figure class="figure interactive" id="cut-or-plant">
+      <p class="interactive-label">Interactive</p>
+      <h3 class="calc-title">Cut one or plant many?</h3>
+      <p class="calc-intro">Pick the size of one large tree:</p>
+
+      <div class="size-buttons" role="group" aria-label="Size of the large tree">
+        <button type="button" class="size-btn" data-d="40" aria-pressed="true">40 cm wide</button>
+        <button type="button" class="size-btn" data-d="60" aria-pressed="false">60 cm wide</button>
+        <button type="button" class="size-btn" data-d="80" aria-pressed="false">80 cm wide</button>
+      </div>
+
+      <p class="swap-text" id="swap-text" aria-live="polite"></p>
+
+      <div class="swap-visual">
+        <div class="swap-big" aria-hidden="true">
+          <svg viewBox="0 0 60 80" id="big-tree-icon">
+            <circle cx="30" cy="26" r="24" fill="#2f6b3a"/>
+            <circle cx="14" cy="36" r="13" fill="#3f8a4a"/>
+            <circle cx="46" cy="36" r="13" fill="#3f8a4a"/>
+            <rect x="25" y="42" width="10" height="36" rx="2" fill="#6b4f35"/>
+          </svg>
+          <span class="swap-big-label" id="swap-big-label">1 tree, 40 cm</span>
+        </div>
+        <span class="swap-equals" aria-hidden="true">=</span>
+        <div class="sapling-grid" id="sapling-grid" role="img" aria-label=""></div>
+      </div>
+
+      <figcaption>
+        New trees matter, but they take decades to grow big. The fastest way to keep carbon out of the air is
+        to protect the big trees we already have.
+      </figcaption>
+    </figure>
+
+    <div class="body">
+      <h2>What trees can't do on their own</h2>
+      <p>
+        <strong>Trees can't keep up with us.</strong> They can't absorb CO₂ as fast as we emit it, so
+        protecting forests has to go alongside cutting fossil fuel use. My teammates cover two ways to do
+        that: <a href="ocean.html">Julio's section on solar panels</a> and
+        <a href="kang.html">Kang's section on solar power</a>.
+      </p>
+      <p>
+        <strong>New trees are slow.</strong> A young tree takes decades to store much carbon.
+      </p>
+      <p>
+        <strong>Stored carbon can be lost.</strong> Fire, disease, or logging can send it back into the air.
+      </p>
+
+      <!-- ================= CALL TO ACTION ================= -->
+      <aside class="cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">What you can do</h2>
+        <p>
+          Support local forest protection and tree-planting programs, and push back on clearing mature woods
+          for development.
+        </p>
+      </aside>
+    </div>
+
+    <!-- ================= SOURCES + AI DISCLOSURE ================= -->
+    <footer class="body notes">
+      <h2>Sources</h2>
+      <h3>Class data</h3>
+      <ol>
+        <li>EES 022 Section 061 class field data, "EES022_061_Forest_data_Esmee," breast height measurements collected September 10, 2026, Lehigh University.</li>
+      </ol>
+      <h3>Research</h3>
+      <ol start="2">
+        <li>Jenkins, J.C., Chojnacky, D.C., Heath, L.S., and Birdsey, R.A. (2003). National-scale biomass estimators for United States tree species. <em>Forest Science</em> 49(1): 12–35.</li>
+        <li>World Resources Institute. <a href="https://www.wri.org/insights/forest-carbon-sink-shrinking-fires-deforestation">"Forest carbon sink shrinking due to fires and deforestation."</a></li>
+        <li>Pan, Y. et al. <a href="https://research.fs.usda.gov/treesearch/67943">"The enduring world forest carbon sink."</a> USDA Forest Service.</li>
+      </ol>
+      <h3>Image credits</h3>
+      <ol start="5">
+        <li>Hero photo: "Dry-Mesic Chestnut Oak - Northern Red Oak Forest at Harpers Ferry NHP in autumn." Milo Pyne, courtesy of NatureServe / National Park Service. CC BY-NC 4.0. <a href="https://npgallery.nps.gov/AssetDetail/4ae960b0-f4a8-4d4e-bd08-37d1432677d0">https://npgallery.nps.gov/AssetDetail/4ae960b0-f4a8-4d4e-bd08-37d1432677d0</a></li>
+        <li>Measuring photo: "Youth Conservation Corps learning about Forestry." Mark Wilson, U.S. Fish and Wildlife Service, 2013. Public domain. <a href="https://www.fws.gov/media/youth-conservation-corps-learning-about-forestry">https://www.fws.gov/media/youth-conservation-corps-learning-about-forestry</a></li>
+        <li>Sapling photo: "Plant A Tree_2022-103" (Volunteers planting seedlings). National Park Service, Flight 93 National Memorial, 2022. Public domain. <a href="https://npgallery.nps.gov/AssetDetail/0835ab72-4fb4-490e-9086-7113bbfc3459">https://npgallery.nps.gov/AssetDetail/0835ab72-4fb4-490e-9086-7113bbfc3459</a></li>
+      </ol>
+
+      <details>
+        <summary>AI disclosure</summary>
+        <p>
+          AI engine: Claude (Anthropic). Claude Opus 5.5 read the class spreadsheets through Google Drive,
+          calculated stored CO₂ from the trunk measurements using the Jenkins et al. 2003 equation, found
+          supporting sources, and drafted this section's content and design plan. Claude Code was used to
+          build this page. Prompts used:
+        </p>
+        <!-- Prompts submitted, copied as written -->
+        <ol>
+          <li>"My three teammates and I are building a website where each tab covers a different environmental problem and solution. Help me pick a problem/solution that's easy for me to work on and will get the best grade. I'm thinking about how trees pull CO₂ out of the air and store the carbon in their wood. Find credible sources on the problem, its causes, its environmental effects and possible solutions. Include the original links and summarize the key findings."</li>
+          <li>"Here are our sources and the data we collected in class. Pull out the most relevant findings, explain the key science, and show how the research connects to our data. Then brainstorm realistic solutions. Compare how feasible they are, what they'd do for the environment, and how well they address the root causes. Point out the strongest evidence for the best one."</li>
+          <li>"Turn everything we've discussed into a clear outline for my article on the website. It should introduce the problem, explain its causes and effects, bring in the research and our class data, and end with the proposed solution. Keep it clear and engaging for website visitors."</li>
+        </ol>
+      </details>
+    </footer>
+  </article>
+
+  <footer class="site-footer">
+    <p>EES 022 Final Project · Lehigh University · Fall 2026</p>
+  </footer>
+
+  <script src="js/spencer-data.js"></script>
+  <script src="js/spencer.js"></script>
 </body>
 </html>
